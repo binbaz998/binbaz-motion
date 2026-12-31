@@ -1,0 +1,18 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+.env
+.DS_Store
+Thumbs.db
+*.log
+media/.index-cache.json
+
+# Portfolio videos are too large for a normal GitHub repository.
+# Keep the live copies on the production MEDIA_ROOT persistent disk.
+media/videos/**/*.mp4
+media/videos/**/*.MP4
+media/videos/**/*.webm
+media/videos/**/*.WEBM
+media/videos/**/*.mov
+media/videos/**/*.MOV
