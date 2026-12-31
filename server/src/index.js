@@ -7,6 +7,7 @@ import {
   MEDIA_ROOT,
   NODE_ENV,
   PORT,
+  PROJECT_ROOT,
   SITE_URL,
   VIDEOS_ROOT,
 } from "./config.js";
@@ -14,6 +15,27 @@ import { createIndexStore } from "./mediaIndex.js";
 import { serveMedia } from "./serveMedia.js";
 import { startMediaWatcher } from "./watch.js";
 
+function copyMissingMedia(sourceDir, destinationDir) {
+  if (!fs.existsSync(sourceDir)) return;
+  fs.mkdirSync(destinationDir, { recursive: true });
+  for (const entry of fs.readdirSync(sourceDir, { withFileTypes: true })) {
+    const from = path.join(sourceDir, entry.name);
+    const to = path.join(destinationDir, entry.name);
+    if (entry.isDirectory()) {
+      copyMissingMedia(from, to);
+      continue;
+    }
+    if (!fs.existsSync(to)) fs.copyFileSync(from, to);
+  }
+}
+
+function seedPersistentMedia() {
+  const bundledMedia = path.join(PROJECT_ROOT, "media");
+  if (path.resolve(bundledMedia) === path.resolve(MEDIA_ROOT)) return;
+  copyMissingMedia(bundledMedia, MEDIA_ROOT);
+}
+
+seedPersistentMedia();
 fs.mkdirSync(VIDEOS_ROOT, { recursive: true });
 
 const app = express();

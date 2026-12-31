@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: binbaz-motion
+    runtime: node
+    plan: starter
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: MEDIA_ROOT
+        value: /var/data/media
+      - key: ENABLE_FFPROBE
+        value: 0
+    disk:
+      name: binbaz-media
+      mountPath: /var/data
+      sizeGB: 15

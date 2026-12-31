@@ -130,9 +130,11 @@ This site is a Node/Express app. It needs `/api/videos`, `/media` range requests
 2. Run `npm run build`.
 3. Set `NODE_ENV=production`, `HOST=0.0.0.0`, `PORT`, and `MEDIA_ROOT`.
 4. Start with `npm start`.
-5. Attach a persistent disk of at least 10 GB and mount it at `MEDIA_ROOT`.
+5. Attach a persistent disk of at least 15 GB and mount it so `MEDIA_ROOT` lives on that disk.
 6. Upload the category folders and videos to that media directory.
 7. Set `SITE_URL` only after you have a real public domain.
+
+The included `render.yaml` file prepares a Render web service with a 15 GB persistent disk mounted at `/var/data` and `MEDIA_ROOT=/var/data/media`. A paid Render instance is required for that disk. Free or static hosts cannot keep the portfolio videos after a restart.
 
 On the live host, upload future videos to:
 
@@ -148,7 +150,13 @@ MEDIA_ROOT/videos/short-form/
 MEDIA_ROOT/videos/showreel/
 ```
 
-If `MEDIA_ROOT` is left at the default `./media`, that path is `media/videos/<category>/` on the live server. Files that exist only on your computer are not deployed.
+On the prepared Render disk, that path is:
+
+```text
+/var/data/media/videos/<category>/
+```
+
+If `MEDIA_ROOT` is left at the default `./media`, that path is `media/videos/<category>/` on the live server. Files that exist only on your computer are not deployed. Hero poster images from the repository are copied onto an empty persistent media disk at startup. The MP4/WebM files still have to be uploaded to that disk.
 
 ## Contact details used by the site
 
