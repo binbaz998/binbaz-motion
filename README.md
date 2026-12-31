@@ -114,49 +114,48 @@ This can create missing `.poster.webp` files and write technical duration/size f
 ## Local vs live media
 
 - Changing files in the local `media` folder updates the local website.
-- Changing the live website requires uploading files to the live server’s media folder.
-- The live host must run this Node backend and provide persistent media storage.
-- A static-only deployment cannot discover folders at runtime.
+- The free public website is a static build. It reads `client/public/videos.json` and plays videos from the GitHub Release `portfolio-media`.
 - A folder on your laptop is not automatically synchronized with the public website.
-- GitHub cannot store the portfolio videos. Nineteen current files are larger than GitHub’s 100 MB file limit, and the library is about 5.9 GB. The repository keeps the website code, folder structure, and small poster images. The MP4/WebM files stay on the production media disk.
+- GitHub cannot store the portfolio videos inside the repository. Nineteen current files are larger than GitHub’s 100 MB file limit, and the library is about 5.9 GB. The repository keeps the website code, folder structure, small poster images, and the static video index. The MP4/WebM files are published as GitHub Release assets.
 
-Set `MEDIA_ROOT` to the persistent disk or mounted media directory in production. Keep that directory separate from `client/dist` so a frontend rebuild does not overwrite uploaded videos.
+## Free public deployment
 
-## Deployment
+The public site can run for free as a static website. The pages are hosted on Render Static Sites. The videos are hosted on this repository’s GitHub Release, because free static hosts cannot keep a 5.9 GB media folder.
 
-This site is a Node/Express app. It needs `/api/videos`, `/media` range requests, and runtime folder scanning. GitHub Pages cannot host it.
+1. Keep the videos in the local category folders.
+2. Rebuild the static index:
 
-1. Install dependencies with `npm run install:all`.
-2. Run `npm run build`.
-3. Set `NODE_ENV=production`, `HOST=0.0.0.0`, `PORT`, and `MEDIA_ROOT`.
-4. Start with `npm start`.
-5. Attach a persistent disk of at least 15 GB and mount it so `MEDIA_ROOT` lives on that disk.
-6. Upload the category folders and videos to that media directory.
-7. Set `SITE_URL` only after you have a real public domain.
-
-The included `render.yaml` file prepares a Render web service with a 15 GB persistent disk mounted at `/var/data` and `MEDIA_ROOT=/var/data/media`. A paid Render instance is required for that disk. Free or static hosts cannot keep the portfolio videos after a restart.
-
-On the live host, upload future videos to:
-
-```text
-MEDIA_ROOT/videos/ugc/
-MEDIA_ROOT/videos/claymation/
-MEDIA_ROOT/videos/3d-animation/
-MEDIA_ROOT/videos/drama/
-MEDIA_ROOT/videos/music-videos/
-MEDIA_ROOT/videos/skeleton-explainers/
-MEDIA_ROOT/videos/youtube-long-form/
-MEDIA_ROOT/videos/short-form/
-MEDIA_ROOT/videos/showreel/
+```bash
+npm run build:static-index
 ```
 
-On the prepared Render disk, that path is:
+3. Upload the videos to the GitHub Release:
 
-```text
-/var/data/media/videos/<category>/
+```bash
+npm run upload:media
 ```
 
-If `MEDIA_ROOT` is left at the default `./media`, that path is `media/videos/<category>/` on the live server. Files that exist only on your computer are not deployed. Hero poster images from the repository are copied onto an empty persistent media disk at startup. The MP4/WebM files still have to be uploaded to that disk.
+4. Commit `client/public/videos.json`, the copied hero posters, and the website code, then push to `main`.
+5. Deploy the repository as a Render Static Site:
+   - Build command: `npm install --prefix client --include=dev && npm run build --prefix client`
+   - Publish directory: `client/dist`
+
+The included `render.yaml` file prepares that free static site.
+
+## Adding videos to the free public site
+
+1. Drop the new MP4 or WebM file into the matching local folder, for example `media/videos/ugc/`.
+2. Run `npm run build:static-index`.
+3. Run `npm run upload:media`.
+4. Commit the updated `client/public/videos.json` and push to GitHub.
+
+Files that exist only on your computer are not public until they are uploaded to the `portfolio-media` release and listed in `videos.json`.
+
+## Optional paid Node hosting
+
+The original Node/Express server can still run locally or on a paid host with a persistent disk. That setup keeps runtime folder scanning. It is not required for the free public website.
+
+Set `MEDIA_ROOT` to the persistent disk or mounted media directory in that paid production setup. Keep that directory separate from `client/dist` so a frontend rebuild does not overwrite uploaded videos.
 
 ## Contact details used by the site
 

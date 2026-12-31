@@ -1,0 +1,793 @@
+{
+  "generatedAt": "2026-12-31T20:33:13.027Z",
+  "categories": [
+    {
+      "id": "ugc",
+      "label": "AI UGC & Product Ads",
+      "filterLabel": "AI UGC & Product Ads"
+    },
+    {
+      "id": "claymation",
+      "label": "Claymation",
+      "filterLabel": "Claymation"
+    },
+    {
+      "id": "3d-animation",
+      "label": "Cinematic 3D Animation",
+      "filterLabel": "3D Animation"
+    },
+    {
+      "id": "drama",
+      "label": "Drama & Storytelling",
+      "filterLabel": "Drama & Storytelling"
+    },
+    {
+      "id": "music-videos",
+      "label": "Music Videos",
+      "filterLabel": "Music Videos"
+    },
+    {
+      "id": "skeleton-explainers",
+      "label": "Skeleton Explainers",
+      "filterLabel": "Skeleton Explainers"
+    },
+    {
+      "id": "youtube-long-form",
+      "label": "YouTube Videos",
+      "filterLabel": "YouTube Videos"
+    },
+    {
+      "id": "short-form",
+      "label": "Short-Form",
+      "filterLabel": "Short-Form"
+    }
+  ],
+  "languages": [
+    {
+      "id": "en",
+      "label": "English",
+      "dir": "ltr"
+    },
+    {
+      "id": "es",
+      "label": "Spanish",
+      "dir": "ltr"
+    },
+    {
+      "id": "ar",
+      "label": "Arabic",
+      "dir": "rtl"
+    }
+  ],
+  "showreel": {
+    "id": "showreel/binbaz-motion-showreel",
+    "title": "Binbaz Motion Showreel",
+    "description": null,
+    "category": "showreel",
+    "categoryLabel": "Showreel",
+    "language": null,
+    "languageLabel": null,
+    "languageDir": "ltr",
+    "duration": 40,
+    "width": 1920,
+    "height": 1080,
+    "aspect": "landscape",
+    "featured": false,
+    "sortOrder": null,
+    "tags": [],
+    "poster": "/media/videos/showreel/binbaz-motion-showreel.poster.webp?v=1798713364654-253826",
+    "preview": null,
+    "captions": [],
+    "sources": [
+      {
+        "type": "video/mp4",
+        "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/showreel__binbaz-motion-showreel.mp4"
+      }
+    ],
+    "updatedAt": 1798713364653.9358
+  },
+  "videos": [
+    {
+      "id": "3d-animation/3d ANIMATED PIXAR",
+      "title": "3d ANIMATED PIXAR",
+      "description": null,
+      "category": "3d-animation",
+      "categoryLabel": "Cinematic 3D Animation",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 202.1,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/3d-animation__3d_ANIMATED_PIXAR.mp4"
+        }
+      ],
+      "updatedAt": 1795723731100.2898
+    },
+    {
+      "id": "claymation/Claymation",
+      "title": "Claymation",
+      "description": null,
+      "category": "claymation",
+      "categoryLabel": "Claymation",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 162.7,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/claymation__Claymation.mp4"
+        }
+      ],
+      "updatedAt": 1796372114281.3079
+    },
+    {
+      "id": "claymation/CLAYMATION 2",
+      "title": "CLAYMATION 2",
+      "description": null,
+      "category": "claymation",
+      "categoryLabel": "Claymation",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 30,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/claymation__CLAYMATION_2.mp4"
+        }
+      ],
+      "updatedAt": 1796469097255.2239
+    },
+    {
+      "id": "3d-animation/HEALTHLEY",
+      "title": "HEALTHLEY",
+      "description": null,
+      "category": "3d-animation",
+      "categoryLabel": "Cinematic 3D Animation",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 213.966667,
+      "width": 1080,
+      "height": 1950,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/3d-animation__HEALTHLEY.mp4"
+        }
+      ],
+      "updatedAt": 1797170342370.5857
+    },
+    {
+      "id": "music-videos/HEALTHLEY",
+      "title": "HEALTHLEY",
+      "description": null,
+      "category": "music-videos",
+      "categoryLabel": "Music Videos",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 263.266667,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/music-videos__HEALTHLEY.mp4"
+        }
+      ],
+      "updatedAt": 1795371429299.1665
+    },
+    {
+      "id": "3d-animation/HEALTHLEY 2",
+      "title": "HEALTHLEY 2",
+      "description": null,
+      "category": "3d-animation",
+      "categoryLabel": "Cinematic 3D Animation",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 223.766667,
+      "width": 1080,
+      "height": 1950,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/3d-animation__HEALTHLEY_2.mp4"
+        }
+      ],
+      "updatedAt": 1797241219354.7944
+    },
+    {
+      "id": "music-videos/HEALTHLEY 2",
+      "title": "HEALTHLEY 2",
+      "description": null,
+      "category": "music-videos",
+      "categoryLabel": "Music Videos",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 301.833333,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/music-videos__HEALTHLEY_2.mp4"
+        }
+      ],
+      "updatedAt": 1795251066808.2898
+    },
+    {
+      "id": "ugc/HONEY PEAK UGC 2.mp4",
+      "title": "HONEY PEAK UGC 2.mp4",
+      "description": null,
+      "category": "ugc",
+      "categoryLabel": "AI UGC & Product Ads",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 195.8,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/ugc__HONEY_PEAK_UGC_2.mp4.mp4"
+        }
+      ],
+      "updatedAt": 1793878198133.275
+    },
+    {
+      "id": "ugc/Honey-Peak UGC.mp4",
+      "title": "Honey Peak UGC.mp4",
+      "description": null,
+      "category": "ugc",
+      "categoryLabel": "AI UGC & Product Ads",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 133.466667,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/ugc__Honey-Peak_UGC.mp4.mp4"
+        }
+      ],
+      "updatedAt": 1793885092121.5002
+    },
+    {
+      "id": "3d-animation/honey peak.mp4",
+      "title": "Honey Peak.mp4",
+      "description": null,
+      "category": "3d-animation",
+      "categoryLabel": "Cinematic 3D Animation",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 294.633333,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/3d-animation__honey_peak.mp4.mp4"
+        }
+      ],
+      "updatedAt": 1793444432810.174
+    },
+    {
+      "id": "short-form/HONEYPEAK SHORT.mp4",
+      "title": "HONEYPEAK SHORT.mp4",
+      "description": null,
+      "category": "short-form",
+      "categoryLabel": "Short-Form",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 106.7,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/short-form__HONEYPEAK_SHORT.mp4.mp4"
+        }
+      ],
+      "updatedAt": 1795599234304.0486
+    },
+    {
+      "id": "music-videos/HONEYPEAK SONG.mp4",
+      "title": "HONEYPEAK SONG.mp4",
+      "description": null,
+      "category": "music-videos",
+      "categoryLabel": "Music Videos",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 586.1,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/music-videos__HONEYPEAK_SONG.mp4.mp4"
+        }
+      ],
+      "updatedAt": 1795279103792.1792
+    },
+    {
+      "id": "drama/LUMILAX DRAMA AD.mp4",
+      "title": "LUMILAX DRAMA AD.mp4",
+      "description": null,
+      "category": "drama",
+      "categoryLabel": "Drama & Storytelling",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 25,
+      "width": 480,
+      "height": 854,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/drama__LUMILAX_DRAMA_AD.mp4.mp4"
+        }
+      ],
+      "updatedAt": 1792829788954.2456
+    },
+    {
+      "id": "drama/LUMILAX DRAMA.mp4",
+      "title": "LUMILAX DRAMA.mp4",
+      "description": null,
+      "category": "drama",
+      "categoryLabel": "Drama & Storytelling",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 118.466667,
+      "width": 1080,
+      "height": 1936,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/drama__LUMILAX_DRAMA.mp4.mp4"
+        }
+      ],
+      "updatedAt": 1792768513264.2925
+    },
+    {
+      "id": "youtube-long-form/New-Year-2027-Time-Paradox",
+      "title": "New Year 2027 Time Paradox",
+      "description": null,
+      "category": "youtube-long-form",
+      "categoryLabel": "YouTube Videos",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 59.5,
+      "width": 1920,
+      "height": 1080,
+      "aspect": "landscape",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/youtube-long-form__New-Year-2027-Time-Paradox.mp4"
+        }
+      ],
+      "updatedAt": 1798631763088.3503
+    },
+    {
+      "id": "ugc/PIP",
+      "title": "PIP",
+      "description": null,
+      "category": "ugc",
+      "categoryLabel": "AI UGC & Product Ads",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 90.233333,
+      "width": 1080,
+      "height": 1950,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/ugc__PIP.mp4"
+        }
+      ],
+      "updatedAt": 1797235895061.1726
+    },
+    {
+      "id": "3d-animation/pixar",
+      "title": "Pixar",
+      "description": null,
+      "category": "3d-animation",
+      "categoryLabel": "Cinematic 3D Animation",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 15.066667,
+      "width": 1080,
+      "height": 1910,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": "/media/videos/3d-animation/pixar.poster.webp?v=1798714328178-55176",
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/3d-animation__pixar.mp4"
+        }
+      ],
+      "updatedAt": 1798714328177.5916
+    },
+    {
+      "id": "music-videos/RACHEL WEAR",
+      "title": "RACHEL WEAR",
+      "description": null,
+      "category": "music-videos",
+      "categoryLabel": "Music Videos",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 97.9,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/music-videos__RACHEL_WEAR.mp4"
+        }
+      ],
+      "updatedAt": 1791974087997.9841
+    },
+    {
+      "id": "youtube-long-form/Rage-Bait-Stickman-Explainer",
+      "title": "Rage Bait Stickman Explainer",
+      "description": null,
+      "category": "youtube-long-form",
+      "categoryLabel": "YouTube Videos",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 59.5,
+      "width": 1920,
+      "height": 1080,
+      "aspect": "landscape",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/youtube-long-form__Rage-Bait-Stickman-Explainer.mp4"
+        }
+      ],
+      "updatedAt": 1798703558790.4036
+    },
+    {
+      "id": "3d-animation/See_What_60_Days_Does",
+      "title": "See What 60 Days Does",
+      "description": null,
+      "category": "3d-animation",
+      "categoryLabel": "Cinematic 3D Animation",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 51.566667,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/3d-animation__See_What_60_Days_Does.mp4"
+        }
+      ],
+      "updatedAt": 1791632568851.6848
+    },
+    {
+      "id": "skeleton-explainers/SKELETON SPANISH",
+      "title": "SKELETON SPANISH",
+      "description": null,
+      "category": "skeleton-explainers",
+      "categoryLabel": "Skeleton Explainers",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 122.066667,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/skeleton-explainers__SKELETON_SPANISH.mp4"
+        }
+      ],
+      "updatedAt": 1796727109422.3496
+    },
+    {
+      "id": "skeleton-explainers/skeleton.mp4",
+      "title": "Skeleton.mp4",
+      "description": null,
+      "category": "skeleton-explainers",
+      "categoryLabel": "Skeleton Explainers",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 162.7,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/skeleton-explainers__skeleton.mp4.mp4"
+        }
+      ],
+      "updatedAt": 1795876675376.6282
+    },
+    {
+      "id": "youtube-long-form/Stickman-Fresh-Start-Explainer",
+      "title": "Stickman Fresh Start Explainer",
+      "description": null,
+      "category": "youtube-long-form",
+      "categoryLabel": "YouTube Videos",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 59.5,
+      "width": 1920,
+      "height": 1080,
+      "aspect": "landscape",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/youtube-long-form__Stickman-Fresh-Start-Explainer.mp4"
+        }
+      ],
+      "updatedAt": 1798633332575.7605
+    },
+    {
+      "id": "drama/The Christmas Card",
+      "title": "The Christmas Card",
+      "description": null,
+      "category": "drama",
+      "categoryLabel": "Drama & Storytelling",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 72.6,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/drama__The_Christmas_Card.mp4"
+        }
+      ],
+      "updatedAt": 1797319684824.1206
+    },
+    {
+      "id": "ugc/UGC HEALTHLEY",
+      "title": "UGC HEALTHLEY",
+      "description": null,
+      "category": "ugc",
+      "categoryLabel": "AI UGC & Product Ads",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 113.066667,
+      "width": 1080,
+      "height": 1950,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/ugc__UGC_HEALTHLEY.mp4"
+        }
+      ],
+      "updatedAt": 1797169793499.9993
+    },
+    {
+      "id": "ugc/UGC SPANISH",
+      "title": "UGC SPANISH",
+      "description": null,
+      "category": "ugc",
+      "categoryLabel": "AI UGC & Product Ads",
+      "language": null,
+      "languageLabel": null,
+      "languageDir": "ltr",
+      "duration": 160.366667,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "portrait",
+      "featured": false,
+      "sortOrder": null,
+      "tags": [],
+      "poster": null,
+      "preview": null,
+      "captions": [],
+      "sources": [
+        {
+          "type": "video/mp4",
+          "src": "https://github.com/binbaz998/binbaz-motion/releases/download/portfolio-media/ugc__UGC_SPANISH.mp4"
+        }
+      ],
+      "updatedAt": 1796820875220.4634
+    }
+  ]
+}

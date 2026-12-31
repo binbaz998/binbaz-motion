@@ -15,11 +15,18 @@ export function useMediaIndex() {
   const [error, setError] = useState<string | null>(null);
   const fingerprint = useRef("");
 
+  const readIndex = async (url: string) => {
+    const response = await fetch(url, { cache: "no-store" });
+    if (!response.ok) return null;
+    const type = response.headers.get("content-type") || "";
+    if (!type.includes("application/json")) return null;
+    return (await response.json()) as MediaIndex;
+  };
+
   const refresh = useCallback(async () => {
     try {
-      const response = await fetch("/api/videos", { cache: "no-store" });
-      if (!response.ok) throw new Error("Unable to load the portfolio");
-      const data = (await response.json()) as MediaIndex;
+      const data = (await readIndex("/api/videos")) || (await readIndex("/videos.json"));
+      if (!data) throw new Error("Unable to load the portfolio");
       const nextFingerprint = JSON.stringify({
         generatedAt: data.generatedAt,
         showreel: data.showreel?.id,
